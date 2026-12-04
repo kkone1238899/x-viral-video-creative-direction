@@ -1481,6 +1481,49 @@
 
 **来源**：[lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) · ⭐24,638 · 许可证未识别（仓库含 LICENSE 文件，GitHub API 未识别 SPDX）· 更新于 2026-12-03（GitHub API 核验；README 已读；经 @RachidSettas 与 @PixelArk_1 2026-12-03 帖引入）
 
+## 本批新增：GitHub 3 个
+
+（2026-12-03 晚档衍生仓信号，本档核查收录；三仓 README 均已读过确认干货，star 与更新时间均为当日 GitHub API 实测）
+
+### Lemo-Opuscar 衍生：新增 30 种风格 + 口播加解说工作流（zhgarylu/claude-video）
+
+**核心提炼**
+- 解决什么问题：上游 lemo-opuscar 只有 43 种风格，且没有"真人出镜讲、画面在旁边画"的做法。这个衍生仓在上游基础上新增 30 种风格（青花瓷、敦煌壁画、包豪斯、木版年画、塔罗牌、羊毛毡等中国风与手工艺风），并加了一套口播加解说工作流：给一条口播视频，影片用选定风格把解释画在讲者周围。
+- 核心用法（3 步）：1) 逛图鉴选风格（gallery 页面可按分类筛选、搜"本仓库新增"）；2) 口播工作流：素材预处理 → 逐词时间码与停顿 → 把讲者画进页面 → 人声下混音，6 个 demo、3 种版式（含竖屏）；3) 成片不进 git，30 种新增风格与 demo 成片在 release 里取；风格按 Claude Opus 5.5 调校，换模型效果可能打折。
+- 什么时候用 / 常见坑：知识科普口播、产品讲解；坑：许可证未识别（仓库含 LICENSE 文件，GitHub API 未识别 SPDX；上游为 MIT），商用前核对许可；README 头图称 91 种风格、正文称 43→73 种，数字口径不一致，以正文新增 30 种为准。
+
+**适用场景**：知识/科普类口播账号；想做风格化讲解视频的创作者。
+
+**怎么用它搞钱**：口播 + 风格解说视频代做——按"风格包 + 口播成片"收费；或帮品牌定制专属风格。
+
+**来源**：[zhgarylu/claude-video](https://github.com/zhgarylu/claude-video) · ⭐65 · 许可证未识别（仓库含 LICENSE 文件，GitHub API 未识别 SPDX；上游 lemo-opuscar 为 MIT）· 更新于 2026-12-03（GitHub API 核验；README 已读；2026-12-03 晚档衍生仓信号，本档核查收录）
+
+### 文字稿进，带配音、字幕、封面和发布文案的竖屏成片出（anneheartrecord/charles-video-maker）
+
+**核心提炼**
+- 解决什么问题：写好文字稿到发出成片之间还有配音、字幕、封面、发布文案一堆手工活。这个 skill 把"文字稿 → 带配音、字幕、封面和发布文案的竖屏成片"做成一条线，画面是代码一帧一帧画出来的，不用视频生成模型。
+- 核心用法（3 步）：1) `npx skills add anneheartrecord/charles-video-maker` 装好后直接告诉 agent 想做什么；2) 支持抖音模式（事实核查、解剖机器等模块）与可选 Lemo-Opuscar 风格；3) 作者自报：2026-10-20 新号 13 天 37 万播放、单条最高 23.1 万、0 投流——均为作者自报数据（截至 2026-11-02），作者自己也提醒同一套流水线也做出过几十播放的片子，流量主要由选题和开头 3 秒决定。
+- 什么时候用 / 常见坑：知识科普、心理学、财经类竖屏短视频；坑：需要 Python 3.9+、Node 20.10+、FFmpeg；播放量为作者自报，别当效果承诺。
+
+**适用场景**：做抖音/视频号知识科普竖屏号的创作者与小团队。
+
+**怎么用它搞钱**：竖屏知识短视频代做——按"文稿 + 成片 + 发布文案"打包收费；或用这套流水线起自己的科普号再接商单。
+
+**来源**：[anneheartrecord/charles-video-maker](https://github.com/anneheartrecord/charles-video-maker) · ⭐96 · MIT · 更新于 2026-12-01（GitHub API 核验；README 已读；2026-12-03 晚档衍生仓信号，本档核查收录）
+
+### 让 AI 读懂歌词、卡准节拍，用代码做音乐 MV（Yari-tuber/mv-director）
+
+**核心提炼**
+- 解决什么问题：给一首歌做 MV，要听懂音乐、读懂歌词、卡准节拍、画对画面，四件事通常得分开做。这个 skill 让 Codex/Claude Code 一条线走完：分轨找拍、逐字对齐、逐句写分镜、代码画画、审片返修。
+- 核心用法（4 步）：1) demucs 分轨（鼓/人声等），找每拍、每小节、副歌与抽鼓，对齐模型把每字开唱时间对到约 0.1 秒；2) 先写歌的主题/主角/情绪线，再逐句写分镜；3) 画风可借 lemo-opuscar、花叔 huashu-art-motion 等风格库，skill 会先翻画风、推荐几款再问你要哪个；4) 镜头切在小节头、副歌那一拍画面炸开、字在唱出那一刻出现，渲 1080p 60 帧后从成片画面里复量字幕与卡点，不合格自己改。
+- 什么时候用 / 常见坑：音乐 MV、歌词视频；坑：需 Python 3.9+、ffmpeg、torch/transformers，对齐模型首次下载约 1.8GB（国内设 HF_ENDPOINT 镜像）；装完要新开对话。
+
+**适用场景**：音乐人、MV 创作者；想做歌词可视化/音乐短视频的团队。
+
+**怎么用它搞钱**：音乐 MV 代做——按歌收费；或给音乐人搭"一首歌一支 MV"的批量工作流。
+
+**来源**：[Yari-tuber/mv-director](https://github.com/Yari-tuber/mv-director) · ⭐123 · MIT · 更新于 2026-12-03（GitHub API 核验；README 已读；2026-12-03 晚档衍生仓信号，本档核查收录）
+
 ## 发布时同步改动
 
 - 顶部 star 核验行：`Star counts verified via GitHub API on 2026-11-07` → `2026-11-20`
@@ -1565,6 +1608,7 @@
 
 ## 更新日志
 
+- 2026-12-04：早档 GitHub 3 个（zhgarylu/claude-video 65★ 许可证未识别：上游 lemo-opuscar 43 种风格 + 新增 30 种 + 口播加解说工作流；anneheartrecord/charles-video-maker 96★ MIT：文字稿进、带配音字幕封面的竖屏成片出，作者自报 13 天 37 万播放未核实；Yari-tuber/mv-director 123★ MIT：读懂歌词卡准节拍、用代码做音乐 MV；2026-12-03 晚档衍生仓信号，本档核查收录）；共 103 条
 - 2026-12-03：晚档 X 8 条（@noahduck283 互动影游 6 块大作设计思路、@RachidSettas + @PixelArk_1 Lemo-Opuscar 纯代码 99 种电影风格、@tangxc9ke 1000 条客户评论变 Meta 广告 6 步 Claude 技能流程、@wquguru MiniMax H3 时尚平面交互卡点变装导演提示词、@Oicai777 Muse 抽 10 秒短片两个开源 Skill、@vincentzhangzx 10 个产品发布视频宝藏网站、@TraceJie AI 视频站商业账本 Article、@zhangcheng0688 hypit 参考视频拆镜头结构跑 100 变体）+ GitHub 1 个（lemomo-ai/lemo-opuscar 24,638★，许可证未识别）；去重 @spect3ral Claude 内 AI UGC 工作室引流帖、@Sadiqjhussaini0 极简四步工作流（均无方法细节）；共 100 条
 - 2026-12-03：午档 X 18 条（@swordBluesy 用 Claude 起一个不露脸 YouTube 频道、@lwssfxhj 给 Muse 配上 4 个 Skill，组建一个小型、@octopusaia 一部 AI 短片的六工具分工链路，再由一个"导演"串、@Harry_thingss 电影级一镜到底动作戏 Master Prompt：3、@Kainative 4 组能直接用的术语和提示词：别把提示词写成作文、@abs_crea8or MAGI-2 的 UGC 产品广告完整提示词：15 、@MarkBaii 啃完 8 篇 1400 万浏览的 AI 视频教程：先、@LeeAIStack AI 漫剧人物"拍一百集不换脸"：风格母版 + 定妆、@tantanyuli 七个 Grok Bot 已经跨到"交出成品"：歌词变、@leaf_sanren 自动出片 + 剪辑的王炸组合：Antigravity、@weijinqi222 用 MiniMax H3 做出一部 8 分钟短剧：5、@AIPMAndy 如何用拍电影的理论，降维打击做出优质 AI 视频、@XinWEN2001 踩穿 7 个血坑，用 AI 把@陶阿狗君封神的色卡变、@daodao166888 不露脸英文 YouTube 猎奇知识科普频道的四组提、@tangxc9ke 个人 AI 变现案例分析：成都 95 后一人用 AI、@MarkBaii 打造死忠粉的 8 个认知偏差、@aikangarooking AI 动画的外挂：15 个 Claude 制作动画开、@zhouzhou420505 15 秒 AI 视频的自动化生产线：Grok Bot）；GitHub 新增 1 个（nigo-studio/ai-film-skills 31★ MIT）
 - 2026-12-03：早档 X 13 条（@zhouzhou420505 14 项目拼 AI 讲解视频生产线、@ModengSir Codex 里做动态短片、@rwayne 四点工作流、@swordBluesy Higgsfield 竖屏广告八步、@kenny8004890405 10 个专治 AI 味的设计 Skills + @RachidSettas 补充、@HeLi8866 Claude Opus 5.5 手绘赛璐璐动画导演提示词、@AIPMAndy 榨干 Claude 做视频十节、@FantazhaC 反推甲方审美偏好、@superfang119 代码级微米返修、@zhspw7 4 个 Skill 配齐四岗位、@LJL06019 工具分层 + 混合工作流、@the15frame 47 个项目工具地图、@EianLu 6 个工具串联全流程）+ GitHub 1 个（AIPMAndy/Andy-Video-Skill 22★ MIT）；老条目 star 刷新（282/374/329/121/364/8456/225/1336）；共 72 条
