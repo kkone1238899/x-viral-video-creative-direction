@@ -6,7 +6,7 @@
 > 
 > Each entry answers two questions: what problem it solves (and who it's for), and how to make money with it.
 > 
-> Star counts verified via GitHub API on 2026-12-03. Continuously updated.
+> Star counts verified via GitHub API on 2026-12-16. Continuously updated.
 
 ## 条目
 
@@ -21,7 +21,7 @@
 
 **怎么用它搞钱**：品牌短片创意代做——按"一句话出片"接品牌/商家的 AI 广告单。
 
-**来源**：[Hao0321/ai-media-generator](https://github.com/Hao0321/ai-media-generator) · ⭐282 · 更新于 2026-08-09
+**来源**：[Hao0321/ai-media-generator](https://github.com/Hao0321/ai-media-generator) · ⭐286 · 更新于 2026-08-09
 
 ### AI TVC 广告创意导演（Ethanxwang/tvc-director）
 
@@ -34,7 +34,7 @@
 
 **怎么用它搞钱**：TVC 广告片代做，按条/按项目收费；给电商品牌做产品电影化广告。
 
-**来源**：[Ethanxwang/tvc-director](https://github.com/Ethanxwang/tvc-director) · ⭐374 · 更新于 2026-04-18
+**来源**：[Ethanxwang/tvc-director](https://github.com/Ethanxwang/tvc-director) · ⭐383 · 更新于 2026-04-18
 
 ### 方法论驱动的 AI 创意总监（smixs/creative-director-skill）
 
@@ -47,7 +47,7 @@
 
 **怎么用它搞钱**：品牌创意提案代做、广告 campaign 创意咨询，按项目收费。
 
-**来源**：[smixs/creative-director-skill](https://github.com/smixs/creative-director-skill) · ⭐329 · 更新于 2026-08-08
+**来源**：[smixs/creative-director-skill](https://github.com/smixs/creative-director-skill) · ⭐360 · 更新于 2026-08-08
 
 ### 广告公司岗位 Skill 包（kratosxxxxxx/Agency-Workflow-skills）
 
@@ -60,7 +60,7 @@
 
 **怎么用它搞钱**：品牌全案/整合营销提案代做，按项目收费；把流程标准化后做成 SOP 卖给同行。
 
-**来源**：[kratosxxxxxx/Agency-Workflow-skills](https://github.com/kratosxxxxxx/Agency-Workflow-skills) · ⭐121 · 更新于 2026-05-24
+**来源**：[kratosxxxxxx/Agency-Workflow-skills](https://github.com/kratosxxxxxx/Agency-Workflow-skills) · ⭐127 · 更新于 2026-05-24
 
 ### AI 短视频工业化生产 5 步法（@Ox_Shinji）
 
@@ -220,7 +220,7 @@
 
 **怎么用它搞钱**：TVC 广告片代做——按"策略+执行单+提示词"全套交付收费；或把 15/30 秒模板沉淀为自己的接单 SOP。
 
-**来源**：[nutllwhy/seedance-tvc-director](https://github.com/nutllwhy/seedance-tvc-director) · ⭐364 · MIT · 更新于 2026-10-21（GitHub API 核验；最近代码提交 2026-09-03）
+**来源**：[nutllwhy/seedance-tvc-director](https://github.com/nutllwhy/seedance-tvc-director) · ⭐381 · MIT · 更新于 2026-10-21（GitHub API 核验；最近代码提交 2026-09-03）
 
 ### 同一角色跨场景先做身份卡：身份、服装、场景三层分开定（@AasenVS）
 
@@ -406,7 +406,7 @@
 
 **怎么用它搞钱**：Seedance 2.0 短剧/剧情视频代做——用 Skill OS 把导演流程标准化后按集/按系列收费。
 
-**来源**：[Emily2040/seedance-2.0](https://github.com/Emily2040/seedance-2.0) · ⭐8,456 · MIT · 更新于 2026-11-07（GitHub API 核验；最近代码提交 2026-10-03）
+**来源**：[Emily2040/seedance-2.0](https://github.com/Emily2040/seedance-2.0) · ⭐8,634 · MIT · 更新于 2026-11-07（GitHub API 核验；最近代码提交 2026-10-03）
 
 ### 创意策略不是抄钩子：先懂"为什么这样拍"（@JoelOkureAI）
 
@@ -929,7 +929,7 @@
 
 **核心提炼**
 - 解决什么问题：一个人做 AI 短剧、自媒体、TikTok、电商带货，缺的不是工具，是缺一支队伍——这条帖子用 4 个 Skill 把四个岗位配齐。
-- 核心用法（4 个岗位，star 均为 2026-12-03 GitHub API 实测）：1) HyperFrames｜AI 动画师（heygen-com/hyperframes，94,798★ Apache-2.0）：HTML、CSS、JavaScript 写视频，文字动效、图片转场、动态数据图表、产品宣传片直接渲染 MP4，改标题换配色调节奏直接对话 Codex；2) Remotion Skills｜AI 视频程序员（remotion-dev/skills，8,631★）：`npx skills add remotion-dev/skills`，React 代码做可复用模板，100 款电商产品批量换图换价换文案出片；3) Video Use｜AI 剪辑师（browser-use/video-use，31,867★ MIT）：原始视频放文件夹，AI 分析素材、识别语音、整理时间轴，删废话停顿、筛素材、调节奏、加字幕、处理音频、检查导出；4) Seedance 2.0 Skill OS｜AI 摄影指导（Emily2040/seedance-2.0，库内已有，8,456★）：28 个子技能，创意/小说/剧本/参考图进，规划剧情分镜、人物表演、镜头调度、光影氛围与画面节奏，出专业视频提示词。
+- 核心用法（4 个岗位，star 均为 2026-12-03 GitHub API 实测）：1) HyperFrames｜AI 动画师（heygen-com/hyperframes，94,798★ Apache-2.0）：HTML、CSS、JavaScript 写视频，文字动效、图片转场、动态数据图表、产品宣传片直接渲染 MP4，改标题换配色调节奏直接对话 Codex；2) Remotion Skills｜AI 视频程序员（remotion-dev/skills，8,631★）：`npx skills add remotion-dev/skills`，React 代码做可复用模板，100 款电商产品批量换图换价换文案出片；3) Video Use｜AI 剪辑师（browser-use/video-use，31,867★ MIT）：原始视频放文件夹，AI 分析素材、识别语音、整理时间轴，删废话停顿、筛素材、调节奏、加字幕、处理音频、检查导出；4) Seedance 2.0 Skill OS｜AI 摄影指导（Emily2040/seedance-2.0，库内已有，8,634★）：28 个子技能，创意/小说/剧本/参考图进，规划剧情分镜、人物表演、镜头调度、光影氛围与画面节奏，出专业视频提示词。
 - 组合：Seedance 定创意分镜镜头 → HyperFrames 做动效视觉 → Video Use 剪辑成片 → Remotion 模板复用批量出片；Codex 按任务调 Skill，人负责创意、选题、审美与终审。
 - 什么时候用 / 常见坑：AI 短剧、自媒体矩阵、跨境电商批量带货；坑：帖称 Remotion Skills 6.26 万★与 API 实测不符（skills 仓 8,631★、主仓 remotion-dev/remotion 77,292★），以 API 为准；HyperFrames/Remotion/video-use 已在流水线/剪辑库，本条只收方法，不另入本库 GitHub 表。
 - 注：浏览器报告把③写成 auto-edit（3.07 万★）、④写成 cinematography（2.24 万★），与 API 原文不符，本条以原文为准。
@@ -1402,6 +1402,197 @@
 
 **来源**：[@zhangcheng0688](https://x.com/zhangcheng0688/status/2128474588539498595) · 2026-12-03（北京时间 21:01，经 fxtwitter API 核验；附 52 秒演示视频，口播未转录）
 
+### Gemini 4 Neon + Google Flow 一键 TVC 品牌大片：三层分工 + 8 幕结构 + 三道防翻车闸门（@369Serena，Article）
+
+**核心提炼**
+- 解决什么问题：让一个视频模型从头生成整条广告，Logo 变形、中文乱码、节奏卡不上鼓点。作者三天跑出 5 条茶饮/咖啡品牌片（喜茶、霸王茶姬、茶百道、瑞幸、Manner），办法是三层分工——每个工具只干它最强的那一环：Gemini 4 Neon（Antigravity 内）负责看片拆解、查品牌资料、定调出静帧、操控浏览器、代码剪辑与逐帧验片；Google Flow 只拍真正需要真实物理的几段素材；其余靠静帧 + 代码合成。
+- 核心用法（4 轮对话）：1) 把刷到的优质商业片拖进对话框逐帧拆解——拆瑞幸 22 秒广告得到 8 幕结构：S1 悬念钩子（前 1.8 秒双杯悬浮无字）、S2–S5 原料轰炸（每镜 2 秒）、S6 换杯舞台（下半屏桌面锁死、上半屏流体翻涌）、S7 记忆高潮（三栏反向滚动拼合）、S8 定版 KV 留 5 秒；真正要进 Flow 拍的只有 5 段 2 秒镜头，其余约 70% 交静帧和代码；2) 定品牌先出 4K 静帧和字体样张再纠偏，别急着烧积分——第一版调色串味（杨枝甘露拍出焦糖拿铁色）就按真实成分（鲜芒、红西柚、西米、茶底、生椰乳）重做色盘，字体去参考官网调性生成样张卡挑，产品杯铺深暗底查抠图白边；3) 内置浏览器登好 Flow 后 AI 自动建项目、选 Veo 3.1-Fast、切比例、填英文提示词、下载；4) 一句指令让 AI 验片、配乐、Remotion + FFmpeg 合成 1080×1920 · 50fps 成片。
+- 省分与救片技巧：稳的镜头（纯液体、奶浪）设 x1，易穿帮的动作镜（切水果）开 x3 并行盲选；特殊造型成品（蛋糕、可颂）先出首帧图再图生视频，纯文生会把扁椭圆半熟芝士画成 8 寸美式大蛋糕；英文提示词末尾写死只留真实水花/切脆声、禁配乐人声，白拿原生音效混进成片；每条抽 12 帧查穿帮，Veo 生成 8 秒实际只用 2 秒，后半段抽风直接代码截断（茶百道切苹果糖 3.4–4.6 秒完美、5.2 秒冒果核，截到 4.6 秒前 0 积分救回）；先看 9 宫格预览确认不遮字再导终版。成本账（作者说法）：Flow 免费账号每天送 50 积分，一条 22 秒片 5 段素材约 50–100 赠送积分。
+- 五个踩坑：生图前写清原料真实形态（舒展锯齿红茶枝不是圆球，否则长出"小红辣椒"），饮品微距拍水下透光消塑料感；白色食物（厚酸奶/奶油）严禁纯白背景，配暖砂岩或深摩卡反差底，整颗咖啡豆/坚果别泡进透明水柱冒泡、拍 100% 干态翻滚；食品片默认 0 手部入画，必须扶签就写死戴食品级手套高握木签顶端零触碰；色盘跟当季产品风味和官网海报走、不硬套企业 Logo 色，俯拍桌面给标尺参考图（90° 正俯拍、单颗原料占画宽约 20%、满版铺开杯子压原料上）；换 BGM 先试听 20 秒高潮小样，自己查自己有盲区（旧模板西米点被脑补成"焦糖珠"没发现）。
+- 封成 Skill：把步骤、脚本、避坑打包成全局 Skill——三道防翻车闸门（静帧/提示词独立盲审 → 下完视频 12 帧对照查穿帮筛原声 → 出片前机检 + 9 宫格终审，每关最多修 1 轮）；底层通用规矩固定，8 幕快剪存为 1 号模板，新爆款节奏存 2、3 号模板自动复用避坑规矩；新开空白对话框一句话即可出片（作者跨品类实测）。
+- 什么时候用 / 常见坑：茶饮、咖啡、食品类品牌短片/新品片；坑：文中精细提示词 #1–#5 在配图内、未逐字复录；"外包三五万"为作者对比说法，品牌片商用需品牌授权，别拿练手片直接商用。
+
+**适用场景**：接品牌/商家新品短片的创作者；想用赠送积分跑商业质感片的个人。
+
+**怎么用它搞钱**：按"拆参考片 → 静帧锁 70% 品牌感 → Flow 只拍 5 段肉片 → 代码合片"接茶饮/食品新品片代做，封成 Skill 后一句话复跑，卖的是低成本 + 不翻车的确定性。
+
+**来源**：[@369Serena](https://x.com/369Serena/status/2129845197198827522) · 2026-12-07（北京时间 15:47，经 fxtwitter API 核验；Article 全文已读，约 68.2 万浏览）
+
+### 把品牌海报的"拙趣风"动起来：静/动/合三线 + 无边框融纸（@DZhao63405，Article）
+
+**核心提炼**
+- 解决什么问题：AI 品牌片都在卷深色背景、高速泼液体、大场面特效；作者反着来，把喜茶平面海报的极简语法——大片白纸底、真实饮品/水果、断笔黑线小人、歪扭马克笔大字——迁移成两条 15 秒 60fps 商业片，Google Flow 只花 35 积分（作者账）。
+- 核心用法（静/动/合三线）：需要绝对准确的细节走"静"——4K 产品杯与鲜果抠图、独立生成的马克笔字、黑线涂鸦小人先锁定；代码算不出的真实物理走"动"——Flow 只拍垂直倒汁、爆汁、水下气泡、落冰几段微距；衔接变形配乐走"合"——Gemini 4 写代码本地合成（HyperFrames + FFmpeg）。改转场和叙事只改代码一分钟重渲，不再烧 Flow 积分。
+- 三个关键巧思：1) 真果汁无边框倒进手绘空杯——别让生图模型另画手绘杯（斜度高矮必错位），写脚本读取真杯透明轮廓（连瓶盖提手内孔）描边，再叠手抖、钝头笔触与小断笔，得到像素级 1:1 手绘空容器；Flow 里写死纯白无影棚底（#FFFFFF）拍倒汁，FFmpeg 把浅灰底提纯纯白、合片叠正片叠底，视频矩形灰框消失、果汁像长在白纸上；2) 保真质感——动手前核对真实产品长相（分层顺序、瓶型、悬浮颗粒）；产品图用浅暖灰底（#E6E4E0）生成防透明杯盖被抠伤，抠完铺深暗底验收白边；中文字单独出纯黑图层逐字确认再转透明，手绘元素加 8fps 线条抖动、真杯真流体保持 60fps，手工感来自帧率反差；3) 省分——Veo 3.1-Lite（9:16 · 720p · 4 秒）每条 5 积分，可控镜头 x1、易抽风动作镜 x2 盲选，两条片 7 条素材共 35 积分；抽 12 帧找截断点不重拍（碰撞爆汁前 2.6 秒完美、第 3 秒果心发黑，截在 2.65 秒）；英文词末尾锁干声 ASMR 禁 BGM 人声，原声对动作点、爆发半秒压低 BGM。
+- 返工四稿的教训：V1 转场闪空白纸底——改重叠压层、上一幕被真正扫走；V2 发现本质是"会动的海报合集"——首帧砍到只剩一颗小芭乐 + 拧水龙头小人、空出 85% 暖白留白，删所有视频框，让每个镜头由上一个动作物理推出（拧龙头出水 → 顺水柱下摇进爆汁 → 直灌手绘空杯变真杯）；终版把两个定位无关的产品拆成两条独立单品片，0 额外积分，每帧颜色/鲜果/配乐只围绕一款单品。结论：工具便宜后决定高级感的是敢做减法。
+- 什么时候用 / 常见坑：已有强平面视觉的品牌（茶饮、文创、生活方式）做系列单品片；坑：三段核心指令在配图内未逐字复录；跑通第一条后把画面红线与质检脚本封成本地 Skill，换 SKU 直接复用。
+
+**适用场景**：给有海报/包装视觉资产的品牌做动态短片；想走极简留白路线的创作者。
+
+**怎么用它搞钱**：按"提炼品牌平面语法 → 静/动/合三线 → 单品成片"接品牌系列单品片，换水果换 SKU 复用同一套红线与质检，卖的是风格迁移 + 低积分成本。
+
+**来源**：[@DZhao63405](https://x.com/DZhao63405/status/2131326509910745545) · 2026-12-11（北京时间 17:53，经 fxtwitter API 核验；Article 全文已读）
+
+### 不像廉价货的 AI UGC：6-Agent 工作室 + 人设护照 + claims 文件（@federicountry，Article）
+
+**核心提炼**
+- 解决什么问题：AI UGC 的四个廉价信号——脸在不同广告间漂移、口型对不上声音、钩子第 4 秒才来、不存在的"创作者"声称用过产品三个月。根因是先渲染后导演：视频模型没有记忆，每次生成从零开始，所以工作室本身要当记忆。方案：Claude Code 当导演，6 个子 agent 各管一件事，Picsart 当统一"片场"（180+ 图像/视频/音频模型一个余额，换模型只改 id）。
+- 三条规则变文件：人设护照（persona passport）——一份穷尽描述 + 参考设定图（正面/侧面/背面全身 + 正面/四分之三/侧面脸，纯灰底同装同光），描述逐字粘进她出现的每一个提示词；固定一个小瑕疵（如碎发）当漂移报警器，审片先查它，头发突然变顺滑完美的 take 直接淘汰；小 cast 覆盖多数 brief，前提是两张脸不共享同一赛道，规则统一：一张设定图、一份护照、一个声音、一个场景、一个标志物、一个瑕疵。
+- 脚本写循环不写台词：留人靠未闭合的问题——永不开视频关不上的循环，永不在下一个循环打开前关上当前；20–30 秒广告开三个循环；五种不需要人设"用过"产品的诚实格式；一个正文配三个钩子，品牌用一条广告的钱测三个开头。
+- 逐镜路由 + 先帧后动：视频模型不是相机是风格，按镜头不按项目选引擎；头像模型没有时长设置，片段长度等于音频长度——先写台词、批声音、再拍，永不反序；跨多镜口播用整段旁白生成一条头像 take 再逐镜裁，拼接分段 take 是口型滞后的来源；每镜先出静帧起始帧（图便宜、视频贵），再开全新会话审帧——新对话没有你的记忆，判的是画面不是意图；成片后再过一遍终审。付费调用先报价再确认（SPEND 闸门），人只在花钱前和发布前两个闸门介入。
+- claims 文件保命：虚假评价/证言（含不存在的人写的）已被 FTC 规则禁止，Meta/TikTok 要求标注逼真 AI 视频，YouTube 限制量产重复内容变现；工作室结构上让假证言不可能发生——所有宣称只能来自品牌批准的 claims 文件。"完全合规、每条宣称可追溯到批准表"本身就是赢过低价对手的提案话术。
+- 变现三流（作者规划口径，非承诺）：先卖 UGC 包（小 DTC/Shopify 店每周要新钩子又讨厌管创作者，卖月包不卖单条；报价前先从日志算一条被接受广告的真实成本含废片，那就是底价）；再养人设号（一赛道一脸一周三帖，明确标注 AI）；Picsart 挑战赛奖金顺带参加。卖工作室的格式是 breakdown reel：成片先播，再拆成护照/声音/粗稿/终版图层再拼回去——广告卖产品，拆解卖你。
+- 什么时候用 / 常见坑：给品牌做 AI UGC 广告、组一人广告工作室；坑：文含 Picsart 推广链接与 TG 频道引流，成本/奖金数字为作者说法；插件 PicsArt/gen-ai-skills 本档 API 实测 8★ MIT，未达本库收录线，只收方法不另立项目条目；六个 agent 文件与护照模板在配图/代码块内未逐字复录。
+
+**适用场景**：AI UGC 广告代做、DTC 品牌素材包、想把一人产能做成工作室的创作者。
+
+**怎么用它搞钱**：按"人设护照 + 三钩子一正文 + claims 合规"卖月度 UGC 素材包，先算含废片的单条成本再报价，卖的是合规与不漂移的确定性。
+
+**来源**：[@federicountry](https://x.com/federicountry/status/2130029552755945491) · 2026-12-08（北京时间 03:59，经 fxtwitter API 核验；Article 全文已读，约 97.4 万浏览；含平台推广已注明）
+
+### SaaS 发布视频：三模型分工进 After Effects，交工程文件不交成片（@gmartidesign，Article）
+
+**核心提炼**
+- 解决什么问题：全网发布视频都在说"不用 AE"，作者反着来——Claude Code 在 After Effects 里干活，2 小时做出一条 32 秒发布片，每个图层仍可手动改。纯代码生成视频控制力弱（一个动作不对就反复改提示词），文生视频交的是成片，这套交的是工程文件。作者明说这是 AI 辅助不是 AI 全自动，想要一键按钮的不适合。
+- 三模型分工：Fable 5.2 当创意总监——决定视频说什么、什么感觉，永不碰工程，产出 beat sheet；Opus 5.5 当动画师——按 beat sheet 建图层做动画；Sonnet 5.5 当管家——干吃一下午的杂活（重命名图层/素材/渲染、整理工程与输出文件夹、改图层颜色分类），每轮前后各跑一遍整理清单。
+- 节拍结构（32 秒模板可伸缩）：钩子前几秒上屏；展示 AI 在干活而不只是给答案；每个 UI 动作配声音（打字、点击、嗖声、连接成功的叮声）；结尾只给一个动作一个链接。四个可偷的瞬间：发送按钮 match cut 放大（指令发出本身值得一个节拍）→ 圆形发送按钮变形为同尺寸圆形 logo（同形同尺寸就是现成的 match cut，视线不用跳）；3D 排序（卡片在三维空间洗牌落进 #1–#4 槽位，状态行写"按曝光排序"）；callout 细线标注（Hook/Offer/CTA，观众边看边学会读广告）；吉祥物脸部 wipe 转场进 end card。
+- 从喜欢的参考片起步：用 reanimate（NiazMorshed2007/reanimate，本档 API 实测 3,972★ MIT；已在拉片库收录，本库不重复入表）指向站点/录屏/mp4/gif/Lottie，它录原片、写出每个动画属性的规格（起始、时长、from/to、缓动、错峰），代码重建后同法复拍比对迭代到时序对齐；默认只抄动效不抄外观。接法：reanimate 跑喜欢的那几秒 → 规格给 Fable 配 beat sheet → Opus 在 AE 里重建成关键帧 → 换自家 UI/文案/品牌。抄动效不抄资产，字体图片代码归原作者。
+- 什么时候用 / 常见坑：SaaS/AI 产品发布视频、功能演示片；坑：需要 AE + AE MCP + 产品 UI/logo/品牌资产文件；渲染后先在手机上看头两秒再发。
+
+**适用场景**：做产品发布视频的独立开发者与小团队；接 launch video 代做的创作者。
+
+**怎么用它搞钱**：按"beat sheet → AE 建层 → 管家整理 → 交工程文件"接发布视频代做，客户能自己改图层是差异化卖点。
+
+**来源**：[@gmartidesign](https://x.com/gmartidesign/status/2130386650110783728) · 2026-12-09（北京时间 03:38，经 fxtwitter API 核验；Article 全文已读）
+
+### 用模型给自己拍发布片：人当导演的转向法（@dkundel，Article）
+
+**核心提炼**
+- 解决什么问题：作者（OpenAI 侧）用 GPT-6.3 Astra 给它自己拍发布视频，几乎全部出自单个 Codex 线程——模型写 Python 动画化界面、用 Blender 做 3D 镜头。这条的价值不在工具，在导演工作方式：人的活从亲手制作转向定概念、给参考、快速取舍与审美判断。
+- 概念先行、素材后选：作者先写清开场概念（从正在制作的视频帧开始 → 光标出现、播放 UI 浮现 → 拉远露出 Codex 线程 → 新对话点开模型选择器 6.2 变 6.3 → 发任务看示例一 → 侧边栏再挑两个示例展示不同强项 → 切 persistent 模式再发一个），再让模型去翻内部 Slack 找适配的 demo。模型 18 分钟回 14 个想法，还自己把创意团队的雨中红车镜头与测试者的赛车游戏接上（一句"把这个镜头变成赛车游戏，保留雨"）；作者只在 4 个想法上留批注就让它开拍，并给它 Codex 应用、源码与 motion library 的访问权。
+- motion library 是审美母本：不是什么高大上系统，就是自上一代模型起攒的一批 HyperFrames 组件，多数是拿已有动效视频让模型拆成场景组件得来的——展示"过去光标怎么动"比描述"我想要光标怎么动"容易得多。给参考的原则：凡能给参考就给（博客头图实现定视觉身份、设计团队参考、产品源码保 UI 准确），提示词本身常不够精确；反馈用带时间戳的审片工具评论、甚至圈选画面，晚上批量发出去触发下一轮长跑。
+- 长跑与转向：首剪 52 秒带音效、23 分钟后分享给团队，首剪约 30M tokens（含调研 40M，作者账）；persistent 模式时间感知——重渲染可排到晚上续跑、给截止时间、并行多任务，作者睡前 8 分钟连发 5 条反馈、给总时限 6.5 小时可分子 agent，约 5.5 小时后两版剪辑就绪；白天用手机远程语音转向（3D 示例从 3D 打印改成物理工程机械臂：设计 → 物理仿真验抓力 → 打印 → 实景运行）；模型先用生图做实验室参考图再回 Blender 对齐窗光，甚至算出焦点落在"1 kg"刻字后约一厘米。
+- 模型自查：音视频感知让模型抓出人眼难察的毛病——钢琴 demo 里手是 24fps 而视频 60fps 的卡顿被它发现并修好；单帧都好看、整体感觉不对的问题靠它看成片。配乐开独立线程并行：按创意团队 brief 用 computer use 翻曲库，用音视频理解评估节奏、音效与 BPM 匹配再微调转场。
+- 什么时候用 / 常见坑：产品发布片、品牌 sizzle、需要多 demo 串联的片子；坑：内部工具与模型能力为作者环境，token/时长数字为作者自述；可迁移的是方法——概念段落先写死、motion library 当母本、批注转向、长跑排夜里。
+
+**适用场景**：做发布视频/品牌片的创意负责人；想把 agent 当制作团队指挥的人。
+
+**怎么用它搞钱**：把"概念段落 + 动效组件库 + 批注转向 + 夜里长跑"做成发布片代做流程，卖的是导演判断与组件资产，不是抽卡次数。
+
+**来源**：[@dkundel](https://x.com/dkundel/status/2131522632688291959) · 2026-12-12（北京时间 06:52，经 fxtwitter API 核验；Article 全文已读，约 51 万浏览）
+
+### 导演色卡别直喂：审计 6,543 份资产后的 60/30/5 物理载体 + 锁肤色分离调色（@superfang119，Article）
+
+**核心提炼**
+- 解决什么问题：把"200 位导演色卡"直接丢给 AI，出来的不是电影感而是伪汉字 + 油腻蜡像脸。作者审计全套 10 大色系 × 200 位导演共 6,543 份文件（含 200 份机器可读色卡、2,916 张剧照），跑三代 MiniMax H3 真机对照，把刺眼溢色（Sat > 0.75）从 40.81% 压到 1.89%（王家卫）/ 1.54%（大卫·芬奇），死黑从 33.94% 压到 13.16% / 1.05%（作者实测账）。
+- 底层逻辑：电影感不在滤镜浓度，在光线的真实来源、颜色落脚的物理表面、人物与环境是否同一套光影空气。五组翻车词换物理词：带中文姓名/色号的米白底色卡海报 → 裁掉 2.39:1 上下黑边的单张无字真剧照（只传影调与散景）；"王家卫霓虹红绿全屏复古" → 60/30/5 载体分配；"肤色免受环境色偏" → 4:1 有源实景侧逆光包裹面部骨骼；"无配乐/no music" → 三层声景规范里 non_diegetic_music 锁 N/A（写 no music 反而 50%+ 概率反向召唤罐头 BGM，作者盲测）；首帧已有 35mm 颗粒时视频端别再猛写油光皮肤词，只写增量微动作与呼吸节拍。
+- 三大毒图/毒词陷阱：带字色卡海报是头号伪汉字污染源，多图编码器会把边框文字拷进墙壁衣服——基础清毒用代码从 palette.json 动态绘零文字 Clean Moodboard，写实真人终解是直接换无字真剧照（零文字几何色条仍会把窗户画成红绿贴纸）；剧照目录混无关占位图（芬奇目录 37 张拦下 7 张假图）且 2.39:1 黑遮幅占面积 20%+，不剥黑边算像素分布死黑率虚高二十多个百分点——先白名单清洗 + 剥黑边再算指纹（王家卫死黑 21.01%/均饱和 0.5479 偏暖、芬奇 25.27%/0.4546、岩井俊二 4.68%/0.3222）；提示词文档里的中文草稿与"无配乐"毒词——改 HSL 纯英文色名合成器编译，4 大师 × 5 模式 20 条提示词零汉字泄露、双端静态门禁 0 错误。
+- 两把刀：前端 60/30/5 物理载体配额——单镜只挑 4 个色阶绑物理材质：55–60% 主色落建筑墙面/夜空/暗部体积，约 30–40% 辅色落湿玻璃/旧木框/哑光服装，5% 焦点色只给实用灯反光/雨滴高光/小道具；后端锁肤色分离调色——前端保高动态与自然肤色，出片后 FFmpeg colorbalance 复现剧照暗部高光偏移，中间调钳制 ±0.03 内并开 preserve lightness，肤色与纯白字幕零偏色，不重渲只换母带。显存门槛 6G–96G 通用（6–12G 跑 768p 8 步，16–24G 跑 turbo8 或 768p 20–30 步）。
+- 什么时候用 / 常见坑：本地 H3/ComfyUI 做短剧、MV、广告分镜要稳定导演影调；不适合只套手机滤镜的新手；文中 5 套配方卡与清洗代码骨架在原文内，本条只提炼方法与数字，数字为作者本机实测。
+
+**适用场景**：囤了导演色卡/剧照库想真正用起来的创作者；做电影感短剧与广告分镜的团队。
+
+**怎么用它搞钱**：把"清毒剧照库 + 60/30/5 载体 + 分离调色母带"做成风格定调服务，按导演影调出可复跑配方，卖的是溢色与蜡像脸的量化解决。
+
+**来源**：[@superfang119](https://x.com/superfang119/status/2132102615366562216) · 2026-12-13（北京时间 21:17，经 fxtwitter API 核验；Article 全文已读）
+
+### 3 个子智能体做视频翻盘三铁律：人守审美母本、红线写死、干活与验收拆开（@wedidwork，Article）
+
+**核心提炼**
+- 解决什么问题：同样 3 个原生子智能体、同一模型，第一版土到没法发（深绿网格底 + 大黄字 + 矢量足球场简笔画），改指令架构后第二版 33.3 秒 1080×1920 60fps 直接出成片带可复跑源码。诊断：没给视觉母本和审美约束时，模型为保代码一次跑通会退回最保守的纯代码矢量路线——技术全达标、审美全拉垮。廉价味常不是模型不行，是审美定调与工程执行被混成一句模糊指令。
+- 翻盘只改三件事：1) 审美底牌攥自己手里——把已定调的 11 页杂志风图文 PDF 喂进去，立死红线原始内容零修改、无损高清导出、禁改字裁边拉伸，AI 不再发明视觉风格，只把现成好内容装进精致手机相框动起来；2) 红线写死、空间放开——红线区不可妥协（原宽高比、人物头部标题避开灵动岛圆角、总时长 30–35 秒、每页停留 2.2–2.8 秒、切换 0.35–0.45 秒、结尾音乐淡出），自由区鼓励判断（纸纹氛围、边框质感、滑动阻尼手感、渲染技术栈自选）；长 Prompt 管太细反而捆死模型；3) 真分工 + 独立红队——文件交接、谁也不许同时改同一份代码：Agent 1 视觉与节奏导演只审信息密度出 video_plan.json（首尾各停近 3 秒、中间每页 2.6 秒、左滑 0.4 秒、触控光点不遮图），Agent 2 合成渲染工程师按图施工交 output.mp4 + 源码 ZIP，Agent 3 独立质检不信自述、读元信息逐页抽帧比对原 PDF（顺序、裁边拉伸、触点遮字），并老实汇报"音轨通过波形检查，未实听"——交代盲区比吹完美靠谱。
+- 底层体会：AI 现阶段最强不是替你决定什么算高级，而是在清晰边界与母本下把像素对齐、物理缓动、60fps 渲染、逐帧对账做到极致。三铁律：人守母本与审美上限、AI 扛工程动效；区分红线约束与自由发挥区；干活的与验收的永远拆开、独立抽帧对账。文末附可改写的 3 智能体 Prompt 骨架（任务目标/硬约束/自由空间/分工交付物）。
+- 什么时候用 / 常见坑：图文 PDF/卡片转竖屏视频、多 agent 出片；坑：母本质量决定上限，没有定调素材时先做母本别指望 agent 发明审美；工具为 Dot 原生子智能体，方法可迁移到其他 agent 环境。
+
+**适用场景**：用多智能体做视频/图文转视频的创作者；接内容包装代做的团队。
+
+**怎么用它搞钱**：按"客户给母本 → 红线/自由区拆分 → 导演/工程/红队三 agent"接图文转视频代做，独立质检报告就是交付差异化。
+
+**来源**：[@wedidwork](https://x.com/wedidwork/status/2132495994499813576) · 2026-12-14（北京时间 23:20，经 fxtwitter API 核验；Article 全文已读）
+
+### FreeCityFilm：家乡电影级 AI 宣传片开源方案（@AIPMAndy）
+
+**核心提炼**
+- 解决什么问题：给家乡/城市拍宣传片没预算没剧组。作者把整套方案开源命名 FreeCityFilm：弧线硬切锁帧 + 35mm 胶片调色 + 书法朱印首帧封面 + 广电混音，连同 25 镜提示词与 Agent 全自动 SOP 打包，丢给 AI 出一支 24 秒院线感短片（作者说法）。
+- 核心用法：克隆仓库后把方案交给 Agent 按 SOP 跑——25 镜提示词定镜头、弧线硬切锁帧保转场、35mm 调色定影调、朱印首帧做封面识别、广电混音收尾。本档 GitHub API 实测 AIPMAndy/FreeCityFilm 3★ MIT、2026-12-14 推送，仓库描述另含地标铭牌与 Agent 工作流；未达本库 20★ 收录线，只收方法注脚不另立项目条目。
+- 什么时候用 / 常见坑：城市/家乡/文旅宣传短片起步；坑：帖内只有方案清单、无成片数据与逐镜细节，效果以仓库实跑为准；地标与城市素材注意授权。
+
+**适用场景**：文旅、家乡宣传、城市名片类短片创作者。
+
+**怎么用它搞钱**：按这套"锁帧转场 + 胶片调色 + 朱印封面"接地方文旅/商家宣传片，25 镜模板换地标复用。
+
+**来源**：[@AIPMAndy](https://x.com/AIPMAndy/status/2132491934270951550) · 2026-12-14（北京时间 23:04，经 fxtwitter API 核验；仓库 star 为本档 API 实测）
+
+### Claude 当大脑、Nano Banana 当画笔：广告创意系统的资产是品牌 DNA 不是模型（@Dimentorio，Article）
+
+**核心提炼**
+- 解决什么问题：Claude 不能画图，却成了今年最好一批 AI 广告图的产地——因为它不画一个像素，只做其余全部：读品牌、写提示词、判输出；Nano Banana（Gemini 图像模型）只负责渲染，且能把可读文字渲染进图。推理层 + 渲染层把"描述一张图得一张图"变成"描述一个 campaign 得一批变体"（一个品牌名 + 一个网址，几分钟出 40 张静态广告、每格式四变体、每张带真实产品包装，作者引述案例）。
+- 为什么不直接用 Gemini 网页：实践者答案一致——网页丢上下文，Claude Code 保持上下文且能分析成品图；旧流程是在 Claude 拆 newsletter、写提示词、再逐张粘到 Nano Banana 标签页，接上 MCP/skill 后那个标签页消失。Claude 坐在链条两端：结果不对时改提示词，不手工修图。
+- 提示词按美术指导 brief 写：Nano Banana Pro/2.1 是思考模型，标签汤（dog, park, 4k, realistic）不如 brief——主体、动作、光线、机位、图上文字加引号、必须排除的元素清单。七个可偷的提示词方向：Claude 当创意总监的系统设定；品牌 DNA 文档 → 广告系列模板填充；文章转信息图（Pro 档）；无影棚产品图；从代码出 UI mockup；同一角色的缩略图系列；反馈回路。模型选型（作者整理）：2.1 默认做系列与编辑（API 图像 token 价格为上一代一半、带思考档位与搜索 grounding），Pro 做密文字/信息图/最高事实准确；分数来自 Google 自测、无独立基准（作者已注明）。
+- 失效模式：mockup 是方向不是规格，细节与设计系统一致性仍是人决策、未测真实用户；第一稿几乎总是平庸，不给品味标准 Claude 只会礼貌地给平均值，要明确要求更大胆；编辑失败多因文件路径不是模型，先用真实 PNG 做一次单编辑验证连接；连接器走服务积分、API 走 Google token，每张图带 SynthID 隐形标记。
+- 结论：谁都能一条命令接上 Nano Banana，模型人人相同、半年后又换代；"40 张垃圾图"与"40 张能上线的创意"差距在你喂的文本——品牌 DNA、格式模板、每批后多一行"这条对我们不行"的 skill 文件。Claude 在这套里是不累的美术指导：记得整个项目、诚实看结果。问题变成你能多精确地定义"好"。
+- 什么时候用 / 常见坑：静态广告创意批量生产、品牌视觉系列；坑：七个提示词原文在配图/代码块内未逐字复录；插件 AgriciDaniel/banana-claude 本档 API 实测 1,322★ MIT，已另立 GitHub 条目（见本批新增）。
+
+**适用场景**：投放素材批量生产、品牌视觉、电商广告图团队。
+
+**怎么用它搞钱**：按"品牌 DNA 文档 + 格式模板 + 每批回写禁区"接广告创意包，卖的是角度库与品味标准，不是单张神图。
+
+**来源**：[@Dimentorio](https://x.com/Dimentorio/status/2132565511590572038) · 2026-12-15（北京时间 03:56，经 fxtwitter API 核验；Article 全文已读）
+
+### 审美风格库当母本：12 个类型 Skill 先选风格再生成（@Zyyydntt，Article）
+
+**核心提炼**
+- 解决什么问题：做视频、网站、图片、PPT 每次构思风格都从零描述审美。作者自建 Claude Skill 美术库（自称 444 个 skill、完整商店在 relay.dreamcavy.com，含付费与兑换码引流，已注明），方法是先选风格母本再让模型按母本生成，减少每次从零描述。GitHub 免费仓 fengdejiyihi/free-claude-skills 本档 API 实测 0★、无许可证，未达收录线，只收方法。
+- 第一弹 12 个类型（风格 → 适合）：纸模立体场景书籍预告片（44 秒，橘船穿钟拱、街道从蓝纸折起）→ 书籍预告/手工纸艺宣传；英语绘本跟读短片（横竖版、中英字幕、角色各有配音）→ 儿童启蒙；2.5D 像素短片（40 秒微缩景深世界）→ 游戏风宣传；浮世绘旅途长卷（45 秒无旁白）→ 旅行/东方美学/城市品牌片；城市速写漫步（钢笔勾街巷、水彩晕纸纹）→ 旅行 vlog；黑白漫画分格叙事（转折处音乐骤停）→ 故事/漫画预告；温暖民宿分享卡（多尺寸横竖图）→ 民宿酒店宣传；微缩场景创意图（无文字、小人偶讲主题）→ 文章配图/创意海报；酸性色创意提案 PPT（九页中英、可浏览器编辑导出）→ 创意提案/代理报价；动漫角色互动舞台页（呼吸眨眼、点击跳起说话、6 动作 4 灯光）→ 角色 IP 主页；山谷一镜到底首屏（滚动推进时段）→ 品牌故事页；拱门转场精品酒店首屏（四空间展开、可离线）→ 酒店空间展示。多数视频走代码生成、无需视频大模型（作者说法）。
+- 可迁移做法：把喜欢的画风研究拆解整理进自己的长期审美库，不定期更新；遇到新项目先在库里选母本、复制下载 skill 还原原片或二次创作，而不是对着空白对话框描述审美。
+- 什么时候用 / 常见坑：风格多变的接单型创作者建自己的母本库；坑：商店与兑换码为作者引流，本条不复录兑换码；444 个为作者自称、未独立核验，免费仓 0★ 质量以实跑为准。
+
+**适用场景**：视频/网站/PPT/图片多品类接单者；想沉淀审美资产的创作者。
+
+**怎么用它搞钱**：建自己的风格母本库后按类型接单——书籍预告、绘本、旅行片、提案 PPT 各有现成母本，报价卖的是风格确定性与交付速度。
+
+**来源**：[@Zyyydntt](https://x.com/Zyyydntt/status/2132772948092281342) · 2026-12-15（北京时间 17:41，经 fxtwitter API 核验；Article 全文已读；含商店引流已注明）
+
+### 一小时 50 条视频靠生产系统不靠模型：选题工厂 + 结构化分镜 + 组件库（@AIPMAndy）
+
+**核心提炼**
+- 解决什么问题：想一小时出 50 条视频，最不该做的是开 50 个对话框逐条生成——大概率得到 50 条自己都不想看的。作者判断：生产效率不取决于模型多强，取决于多少工作要重做、多少可直接复用；知识类视频根本没必要每个镜头都用视频生成模型。
+- 核心用法：1) 选题工厂——让 AI 持续研究 X/GitHub/YouTube/行业资讯找真实需求、认知误区、低粉爆款，偏爱"正确的非共识"（普遍认为 A 对、真实世界有反例，找反例给更准解释与实操）；5 个高价值主题各拆 10 个可独立成立的知识点 = 50 个选题，无新信息的直接删；2) 先生成结构化分镜不直接生成视频——标题、核心观点、事实依据、口播、画面、字幕、时间轴统一存 JSON，文案配音画面剪辑可分别改，改一句话只更新数据与时间轴；3) 不同画面用不同技术——产品教程用真实录屏 + ChatCut，数学/技术原理用 Manim，知识讲解与数据可视化用 Remotion，交互 3D 用 Three.js，创意插画封面用 GPT 生图，真运动复杂场景才用 Veo 类模型；录真实操作比 AI 凭空生成假界面便宜且有说服力；4) 视频组件库——标题动画、字幕、图表、转场、产品展示、代码演示预制高质量 Remotion 组件，后续只换标题文字图片数据配音；复用的是制作能力不是内容，品牌风格统一但每条信息价值独立；5) AI 员工按环节分工（选题核查/脚本分镜/素材配音/合成/质检），多模型可混用，关键是统一数据格式交付、上一环节输出直接当下一环节输入；6) 串行改并行——单条渲染 3 分钟、50 条串行 150 分钟，5 并发理论 30 分钟，先用 5 条做压力测试再定并发；7) 设备分工——笔记本指挥审片、Mac mini 跑 Agent 合成渲染、NAS 存素材字体配乐历史成片、云端跑可并行研究生产，素材集中归档复用。
+- 质检与淘汰：每条至少查六件事（事实、开头吸引力、画面服务内容、字幕、声音、版权），FFmpeg 查编码时长播放异常，AI 查关键画面字幕音频；不合格退回对应环节、不能验收直接淘汰，机器质检不代替完整审片、发布前人工确认。一小时排期（素材组件环境就绪前提）：0–10 分选题、10–25 分并行脚本分镜、15–35 分配音录屏素材、25–55 分合成渲染、40–60 分自动质检修复整理；作者明说这是产能设计不是实测成绩，50 条 45 秒完整播放就要 37.5 分钟、人工审片另排。终局指标不是日产条数而是每条有效产出：点击率、观看时长、完播、涨粉、获客反馈回选题与制作系统，淘汰无效内容。
+- 什么时候用 / 常见坑：知识类视频批量生产、内容矩阵；坑：50 条/小时为设计目标未实测；评论区作者自回的 AIPMAndy/Andy-Video-Skill 已在库内（本档实测 23★），不重复入表。
+
+**适用场景**：知识视频账号、内容矩阵、一人视频工作室。
+
+**怎么用它搞钱**：按"选题工厂 + JSON 分镜 + 组件库 + 并行渲染 + 淘汰机制"接批量知识视频代做，卖的是可复用生产系统与有效产出率。
+
+**来源**：[@AIPMAndy](https://x.com/AIPMAndy/status/2132877938186129522) · 2026-12-16（北京时间 00:38，经 fxtwitter API 核验）
+
+### 先 3D 预演锁构图再 AI 渲染：Codex 接 Blender 从立方体做完整条商业广告（@Hxcy520）
+
+**核心提炼**
+- 解决什么问题：直接在 AI 视频里抽构图不可控。作者引"季老师"判断：目前最出效果的流程还是用 Astra 操作 Blender 做场景预演、丝滑可控，再进 AI 视频渲染工作流。作者把 Codex 接入 Blender，从默认立方体开始做完整条 15 秒复古音箱商业广告——没有手动建模、没有手动设关键帧，全程自然语言告诉 AI 想要什么。
+- 核心用法（工具链分工）：Codex 管创意策划与自动化执行；Blender MCP 直接控制三维软件；Blender Cycles 真实物理渲染；ChatGPT Image 做 AI 场景生成；Python 做原创音乐音效；豆包做中文广告配音；FFmpeg 后期合成。覆盖产品设计、三维建模、材质、灯光、摄影机、动画、渲染、音乐、配音全链。成片数据（作者账）：230 个场景物体、5 个镜头、360 帧真实三维渲染。
+- 什么时候用 / 常见坑：产品广告、需要精确构图与镜头调度的片子——创意定调前先用 3D 预演锁构图/镜头，再决定哪些进 AI 渲染、哪些直接 Cycles 出；坑：帖内无提示词与工程细节，效果以演示视频为准（口播未转录）；与库内 Three.js 白模 previs 条目同族，本条新增的是 Codex 全程自然语言驱动 + 完整商业广告实证。
+
+**适用场景**：产品广告、电商宣传片、想一人包办数字制作团队的创作者。
+
+**怎么用它搞钱**：按"自然语言驱动 Blender 预演 → 物理渲染/AI 渲染分工 → 配音合成"接产品广告代做，构图可控是卖点。
+
+**来源**：[@Hxcy520](https://x.com/Hxcy520/status/2132910899208077647) · 2026-12-16（北京时间 02:49，经 fxtwitter API 核验）
+
+### Motion library 落地形态：组件 + 参考片 + 品牌规范 + 使用追踪（@spencerkm）
+
+**核心提炼**
+- 解决什么问题：受 @dkundel 发布片复盘启发（见本批条目），作者花一上午给自己的客户与个人项目建 motion library——把常用视频组件集中成库，而不是每次从零描述动效。
+- 核心用法（库里装什么）：视频组件本体 + 参考片 + 品牌规范 + Figma 链接 + 使用追踪 + 修订历史 + 组件 ID；做成跨 provider 的 agent 都能访问、多人可加/取组件（作者未婚妻给她公司项目用），下一步加社媒模板，成为所有项目共用的创意仓库。作者感慨现在想到就能建、几小时来回提示词完成。
+- 什么时候用 / 常见坑：多客户多项目并行、品牌动效要一致的团队；坑：帖内无库链接与组件清单细节，价值在字段设计——参考片与品牌规范跟组件绑在一起、使用与修订可追踪，agent 才能按母本干活而不是凭空发挥。
+
+**适用场景**：品牌动效、发布视频、社媒模板的团队与个人。
+
+**怎么用它搞钱**：给客户建专属 motion library（组件 + 参考片 + 品牌规范 + ID 追踪）按项目收费，后续每条片子从库里取组件，卖的是复用与一致性。
+
+**来源**：[@spencerkm](https://x.com/spencerkm/status/2132944481313796310) · 2026-12-16（北京时间 05:02，经 fxtwitter API 核验）
+
 ## 本批新增：GitHub 2 个
 
 （经 @alin_zone 2026-11-19 17:35 帖引入；两仓 README 均已读过确认干货，star 与更新时间均为当日 GitHub API 实测）
@@ -1417,7 +1608,7 @@
 
 **怎么用它搞钱**：动画短片代做——按"故事圣经 + 角色锁定 + mega prompt + 成片"打包收费；或把 8 阶段管线沉淀为自己的接单 SOP。
 
-**来源**：[sonlovinbot-team/Muse-animated-short-film](https://github.com/sonlovinbot-team/Muse-animated-short-film) · ⭐225 · MIT · 更新于 2026-11-19（GitHub API 核验；经 @alin_zone 帖引入）
+**来源**：[sonlovinbot-team/Muse-animated-short-film](https://github.com/sonlovinbot-team/Muse-animated-short-film) · ⭐336 · MIT · 更新于 2026-11-19（GitHub API 核验；经 @alin_zone 帖引入）
 ### 手绘口播视频 Skill：主题/文章变边画边讲的有声视频（threerocks/sweety-handdraw-video）
 
 **核心提炼**
@@ -1430,7 +1621,7 @@
 
 **怎么用它搞钱**：手绘科普视频代做——按"口播 + 分镜 + 手绘成片"收费；或用手绘科普账号涨粉后接商单。
 
-**来源**：[threerocks/sweety-handdraw-video](https://github.com/threerocks/sweety-handdraw-video) · ⭐1336 · MIT · 更新于 2026-11-19（GitHub API 核验；经 @alin_zone 帖引入；作者 @leo_xiaolei）
+**来源**：[threerocks/sweety-handdraw-video](https://github.com/threerocks/sweety-handdraw-video) · ⭐1,393 · MIT · 更新于 2026-11-19（GitHub API 核验；经 @alin_zone 帖引入；作者 @leo_xiaolei）
 
 ## 本批新增：GitHub 1 个
 
@@ -1448,11 +1639,11 @@
 
 **怎么用它搞钱**：按目录里的路线接视频代做——知识科普、产品演示、短视频批量生产，先查目录选路线再出片；或帮企业按目录搭 Claude Code 视频工作站。
 
-**来源**：[AIPMAndy/Andy-Video-Skill](https://github.com/AIPMAndy/Andy-Video-Skill) · ⭐22 · MIT · 更新于 2026-12-01（GitHub API 核验；经 @AIPMAndy 帖引入；作者同帖另一项目 NolanVideo 0★ 未达线，仅在 X 条目中作方法注脚）
+**来源**：[AIPMAndy/Andy-Video-Skill](https://github.com/AIPMAndy/Andy-Video-Skill) · ⭐23 · MIT · 更新于 2026-12-01（GitHub API 核验；经 @AIPMAndy 帖引入；作者同帖另一项目 NolanVideo 0★ 未达线，仅在 X 条目中作方法注脚）
 
 ## 本批新增：GitHub 1 个
 
-### nigo-studio/ai-film-skills — 31★ MIT（2026-12-02 更新）
+### nigo-studio/ai-film-skills — 36★ MIT（2026-12-02 更新）
 
 两个面向 Claude Code 的短片制作 Skill，出自 CROW LINE 团队的 AI 短片项目流水线；仓库规划了 11 个制作阶段，当前已上线 2 个。
 
@@ -1479,7 +1670,7 @@
 
 **怎么用它搞钱**：把风格 + 流程固定下来接知识动画代做，按选题批量出片，卖的是"风格资产 + 稳定交付"；或帮品牌定制专属风格包收费。
 
-**来源**：[lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) · ⭐24,638 · 许可证未识别（仓库含 LICENSE 文件，GitHub API 未识别 SPDX）· 更新于 2026-12-03（GitHub API 核验；README 已读；经 @RachidSettas 与 @PixelArk_1 2026-12-03 帖引入）
+**来源**：[lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) · ⭐30,049 · 许可证未识别（仓库含 LICENSE 文件，GitHub API 未识别 SPDX）· 更新于 2026-12-03（GitHub API 核验；README 已读；经 @RachidSettas 与 @PixelArk_1 2026-12-03 帖引入）
 
 ## 本批新增：GitHub 3 个
 
@@ -1496,7 +1687,7 @@
 
 **怎么用它搞钱**：口播 + 风格解说视频代做——按"风格包 + 口播成片"收费；或帮品牌定制专属风格。
 
-**来源**：[zhgarylu/claude-video](https://github.com/zhgarylu/claude-video) · ⭐65 · 许可证未识别（仓库含 LICENSE 文件，GitHub API 未识别 SPDX；上游 lemo-opuscar 为 MIT）· 更新于 2026-12-03（GitHub API 核验；README 已读；2026-12-03 晚档衍生仓信号，本档核查收录）
+**来源**：[zhgarylu/claude-video](https://github.com/zhgarylu/claude-video) · ⭐85 · 许可证未识别（仓库含 LICENSE 文件，GitHub API 未识别 SPDX；上游 lemo-opuscar 为 MIT）· 更新于 2026-12-03（GitHub API 核验；README 已读；2026-12-03 晚档衍生仓信号，本档核查收录）
 
 ### 文字稿进，带配音、字幕、封面和发布文案的竖屏成片出（anneheartrecord/charles-video-maker）
 
@@ -1509,7 +1700,7 @@
 
 **怎么用它搞钱**：竖屏知识短视频代做——按"文稿 + 成片 + 发布文案"打包收费；或用这套流水线起自己的科普号再接商单。
 
-**来源**：[anneheartrecord/charles-video-maker](https://github.com/anneheartrecord/charles-video-maker) · ⭐96 · MIT · 更新于 2026-12-01（GitHub API 核验；README 已读；2026-12-03 晚档衍生仓信号，本档核查收录）
+**来源**：[anneheartrecord/charles-video-maker](https://github.com/anneheartrecord/charles-video-maker) · ⭐107 · MIT · 更新于 2026-12-01（GitHub API 核验；README 已读；2026-12-03 晚档衍生仓信号，本档核查收录）
 
 ### 让 AI 读懂歌词、卡准节拍，用代码做音乐 MV（Yari-tuber/mv-director）
 
@@ -1522,7 +1713,24 @@
 
 **怎么用它搞钱**：音乐 MV 代做——按歌收费；或给音乐人搭"一首歌一支 MV"的批量工作流。
 
-**来源**：[Yari-tuber/mv-director](https://github.com/Yari-tuber/mv-director) · ⭐123 · MIT · 更新于 2026-12-03（GitHub API 核验；README 已读；2026-12-03 晚档衍生仓信号，本档核查收录）
+**来源**：[Yari-tuber/mv-director](https://github.com/Yari-tuber/mv-director) · ⭐137 · MIT · 更新于 2026-12-03（GitHub API 核验；README 已读；2026-12-03 晚档衍生仓信号，本档核查收录）
+
+## 本批新增：GitHub 1 个
+
+（经 @Dimentorio 2026-12-15 帖引入；仓库 README 已读过确认干货，star 与更新时间均为当日 GitHub API 实测）
+
+### Claude Code 里的创意总监式生图：先计划后付费（AgriciDaniel/banana-claude）
+
+**核心提炼**
+- 解决什么问题：在 Claude Code 里生图容易变成盲抽 + 盲花钱。这个插件把 Gemini 图像生成做成可计划、可审查的工作流：付费请求前先展示提示词、模型、数据设置、输出位置与名义估价，批准后才执行。
+- 核心用法（3 步）：1) 安装：`/plugin marketplace add AgriciDaniel/banana-claude` → `/plugin install banana-claude@banana-claude-marketplace` → 启用后重载插件；需要 Claude Code 2.1.199+、Python 3.11+、开通计费的 Gemini API key（Linux/macOS，Windows 走 WSL）；2) 一句话说清想要的图（如"城市感 16:9 GitHub 头图、左侧留文案空间"），它离线先建视觉 brief、选路线、给计划，你审提示词/参考/隐私设置/估价，批准只授权一次 provider 尝试；3) 成图带隐私友好的 metadata sidecar 保存，再查真实像素决定改、重生还是交付。能力面：生成（campaign 视觉、封面、产品场景、图表、社媒资产）、编辑（只改一处、保身份几何品牌细节）、续作（存 Nano Banana 2.1/Pro 会话或把上张图当新参考）、对比（最多三提示词 × 三模型路线有界组合）、审查（文案、裁切、构图、一致性、伪影、权利、来源）、排版（精确文字时本地叠加批准文案/字体/logo/光栅图）。
+- 什么时候用 / 常见坑：广告创意、品牌视觉、封面与产品图批量生产；坑：插件默认禁用安装（生图是付费动作）、路由 Nano Banana 2.1 默认/2 Lite/Pro，旧 2 只留 512 草稿；与 @Dimentorio 条目配套看——工具解决计划与审查，品牌 DNA 与品味标准仍要自己喂。
+
+**适用场景**：用 Claude Code 做广告/品牌视觉的创作者与小团队；需要生图成本可控的投放素材生产。
+
+**怎么用它搞钱**：按"brief → 计划审查 → 批准生成 → 像素审查"接广告视觉包，估价前置让报价有据，卖的是可控成本与可追溯交付。
+
+**来源**：[AgriciDaniel/banana-claude](https://github.com/AgriciDaniel/banana-claude) · ⭐1,322 · MIT · 更新于 2026-11-27（GitHub API 核验；README 已读；经 @Dimentorio 2026-12-15 帖引入）
 
 ## 发布时同步改动
 
@@ -1541,6 +1749,8 @@
 - 午档：新增 X 18 条（@swordBluesy 用 Claude 起一个不露脸 YouTube 频道、@lwssfxhj 给 Muse 配上 4 个 Skill，组建一个小型、@octopusaia 一部 AI 短片的六工具分工链路，再由一个"导演"串、@Harry_thingss 电影级一镜到底动作戏 Master Prompt：3、@Kainative 4 组能直接用的术语和提示词：别把提示词写成作文、@abs_crea8or MAGI-2 的 UGC 产品广告完整提示词：15 、@MarkBaii 啃完 8 篇 1400 万浏览的 AI 视频教程：先、@LeeAIStack AI 漫剧人物"拍一百集不换脸"：风格母版 + 定妆、@tantanyuli 七个 Grok Bot 已经跨到"交出成品"：歌词变、@leaf_sanren 自动出片 + 剪辑的王炸组合：Antigravity、@weijinqi222 用 MiniMax H3 做出一部 8 分钟短剧：5、@AIPMAndy 如何用拍电影的理论，降维打击做出优质 AI 视频、@XinWEN2001 踩穿 7 个血坑，用 AI 把@陶阿狗君封神的色卡变、@daodao166888 不露脸英文 YouTube 猎奇知识科普频道的四组提、@tangxc9ke 个人 AI 变现案例分析：成都 95 后一人用 AI、@MarkBaii 打造死忠粉的 8 个认知偏差、@aikangarooking AI 动画的外挂：15 个 Claude 制作动画开、@zhouzhou420505 15 秒 AI 视频的自动化生产线：Grok Bot）；GitHub 新增 1 个（nigo-studio/ai-film-skills 31★ MIT，见本批新增）
 
 - 晚档：新增 X 8 条（@noahduck283 互动影游 6 块大作设计思路、@RachidSettas + @PixelArk_1 Lemo-Opuscar 纯代码 99 种电影风格、@tangxc9ke 1000 条客户评论变 Meta 广告 6 步 Claude 技能流程、@wquguru MiniMax H3 时尚平面交互卡点变装导演提示词、@Oicai777 Muse 抽 10 秒短片两个开源 Skill、@vincentzhangzx 10 个产品发布视频宝藏网站、@TraceJie AI 视频站商业账本 Article、@zhangcheng0688 hypit 参考视频拆镜头结构跑 100 变体）；GitHub 新增 1 个（lemomo-ai/lemo-opuscar 24,638★，许可证未识别，见本批新增）；去重 @spect3ral、@Sadiqjhussaini0；老条目 star 未刷新（早档当日已刷新）；共 100 条
+
+- 2026-12-16 早档：新增 X 13 条（@369Serena Gemini+Flow TVC 三层分工、@DZhao63405 拙趣风静/动/合、@federicountry 6-Agent UGC 工作室、@gmartidesign SaaS 发布视频三模型分工、@dkundel 导演转向法、@superfang119 导演色卡 60/30/5、@wedidwork 3 子智能体三铁律、@AIPMAndy FreeCityFilm、@Dimentorio Claude 大脑 Nano Banana 画笔、@Zyyydntt 审美风格库、@AIPMAndy 一小时 50 条生产系统、@Hxcy520 Blender 预演、@spencerkm motion library）；GitHub 新增 1 个（AgriciDaniel/banana-claude 1,322★ MIT，见本批新增）；老条目 star 刷新（GitHub API 实测 2026-12-16：Hao0321/ai-media-generator 282→286、Ethanxwang/tvc-director 374→383、smixs/creative-director-skill 329→360、kratosxxxxxx/Agency-Workflow-skills 121→127、nutllwhy/seedance-tvc-director 364→381、Emily2040/seedance-2.0 8,456→8,634、sonlovinbot-team/Muse-animated-short-film 225→336、threerocks/sweety-handdraw-video 1,336→1,393、AIPMAndy/Andy-Video-Skill 22→23、nigo-studio/ai-film-skills 31→36、lemomo-ai/lemo-opuscar 24,638→30,049、zhgarylu/claude-video 65→85、anneheartrecord/charles-video-maker 96→107、Yari-tuber/mv-director 123→137）；顶部 star 核验行更新至 2026-12-16；共 117 条
 
 ## 去重与剔除记录
 
@@ -1578,12 +1788,18 @@
 - 未核实线索（未计入）：@Kainative 术语提示词帖（浏览器称显示 6 小时前，疑似午档 14:13 已收帖，未打开核对准确时间戳）；lemo-opuscar 衍生仓 zhgarylu/claude-video 64★、anneheartrecord/charles-video-maker 96★、Yari-tuber/mv-director 123★（GitHub 搜索核验时发现，均未由 X 帖引入，留待次日早档核查）；@noahduck283 帖内 4 张配图文字未 OCR；@TraceJie Article 配图内文字未 OCR；@zhangcheng0688 52 秒演示视频口播未转录。
 - 覆盖：10 组关键词×Latest（首屏）＋ 3 位作者时间线抽查（@RachidSettas、@swordBluesy、@zhouzhou420505；@octopusaia、@AIPMAndy、@MarkBaii、@luoallen、@LeeAIStack、@abs_crea8or 等其他常发作者时间线未逐一打开，主要靠关键词 Latest 覆盖）；登录态正常、全程只读无互动、未遇真人验证；覆盖至 2026-12-03 约 21:10，之后新帖不在本次范围。
 
+- 2026-12-16 早档去重/剔除：@Lann330 一人 AI 视频团队帖仅三行清单（Remotion Skills + 未具名的 20 个项目），方法过薄不收，remotion-dev/skills 已在库内条目中提及；reanimate（3,972★ MIT）已在拉片库收录，本库只在 @gmartidesign 条目注脚不重复入表；PicsArt/gen-ai-skills 8★、AIPMAndy/FreeCityFilm 3★、fengdejiyihi/free-claude-skills 0★ 均未达 20★ 线，只在对应 X 条目作注脚；@Zyyydntt 商店兑换码不复录。
+- GitHub 关键词（2026-12-16）：文档关键词 `creative director ai video` 仅 2 个 0★（含 TapoHong/ai-commercial-director-skill 0★，方法描述对口但未达线记信号）；补充 `ai creative director` 最高 rahamanbinujit/claude-design-engine 16★、`creative director skill` 除库内 smixs 360★ 外最高 rigarcia07/social-creative-director-skill 19★、`creative direction prompt` / `art direction ai video` / `tvc director skill`（仅库内 nutllwhy 381★）/ `ad creative skill`（最高 16★）/ `ai video director skill`（最高 10★）均无 >20★ 新仓；GitHub 新增 1 个为 X 引入的 banana-claude。
+- 浏览器报告偏差纠正（均以 fxtwitter API 原文为准）：@369Serena 核心为三层分工 + 8 幕结构 + 三道闸门，浏览器版"品牌色/产品形态/场景氛围/镜头节奏可复用结构、15 秒品牌识别"原文未见；@federicountry 六 agent 与 claims 文件细节以 Article 全文为准，浏览器版角色清单为概括；@gmartidesign 三模型为 Fable 创意总监/Opus 动画师/Sonnet 管家，浏览器版"问题—转折—英雄镜头—CTA"原文未见；@dkundel 核心为概念段落 + motion library + 批注转向 + persistent 长跑，浏览器版"定义好坏、快速否决"为概括；@Dimentorio 40 张创意为文中引述案例、七个提示词在配图内未复录；@Zyyydntt 12 个类型以 Article 清单为准、兑换码不收录；@AIPMAndy 50 条为产能设计非实测，原文已明说。
+- 未核实线索（未计入）：各 Article 配图内提示词原文（@369Serena 精细提示词 #1–#5、@DZhao63405 三段指令、@federicountry agent 文件与护照模板、@gmartidesign starter prompts、@Dimentorio 七个提示词）未逐字复录；@Hxcy520 演示视频口播未转录；@spencerkm motion library 无公开链接未核验；品牌片与 UGC 成本/收入数字均为作者自述。
+- 覆盖：中文 12 组 + 英文 10 组关键词×Latest + since:2026-12-04（每组约 3 屏、部分 4 屏，另补 12 月 4–7 日分段）+ 13 位常发作者合并 from: 定向查（@AIPMAndy、@RachidSettas 另单独看近期帖）；登录态正常、全程只读无互动、未遇真人验证；覆盖至 2026-12-16 约 09:00（北京时间），之后新帖不在本次范围；Latest 语义扩展噪声大、13 位作者未逐人翻完 13 天时间线、长文评论区未逐条展开，窗口内低互动帖可能漏检。
+
 ## 收录标准
 
 - 来源：X 博主实战分享（原帖 / 评论区 / 引用链）及 GitHub 高星项目
 - 收录线：star > 20 且一年内有更新；不达标的条目移除
 - 每条格式：核心提炼（解决什么问题 / 核心用法 3–5 步 / 什么时候用和常见坑）+ 适用场景 + 怎么用它搞钱 + 来源
-- Star 数为 2026-10-25 经 GitHub API 核验；持续收录中
+- Star 数为 2026-12-16 经 GitHub API 核验；持续收录中
 - 去重：同一项目只收录一次，不堆 raw 链接
 
 ## 相关分类
@@ -1608,6 +1824,7 @@
 
 ## 更新日志
 
+- 2026-12-16：早档 X 13 条（@369Serena Gemini 4 Neon + Google Flow TVC 三层分工 8 幕结构三道闸门、@DZhao63405 喜茶拙趣风静/动/合 35 积分两条片、@federicountry 6-Agent UGC 工作室人设护照 claims 文件、@gmartidesign SaaS 发布视频三模型分工进 AE、@dkundel 用 Astra 拍发布片导演转向法、@superfang119 导演色卡审计 6,543 份 60/30/5 物理载体、@wedidwork 3 子智能体三铁律、@AIPMAndy FreeCityFilm 家乡宣传片开源方案、@Dimentorio Claude 大脑 Nano Banana 画笔、@Zyyydntt 审美风格库 12 类型、@AIPMAndy 一小时 50 条生产系统、@Hxcy520 Codex 接 Blender 预演做商业广告、@spencerkm motion library）+ GitHub 1 个（AgriciDaniel/banana-claude 1,322★ MIT，经 X 引入；文档关键词无 >20★ 新仓）；老条目 star 刷新（286/383/360/127/381/8,634/336/1,393/23/36/30,049/85/107/137）；共 117 条
 - 2026-12-04：早档 GitHub 3 个（zhgarylu/claude-video 65★ 许可证未识别：上游 lemo-opuscar 43 种风格 + 新增 30 种 + 口播加解说工作流；anneheartrecord/charles-video-maker 96★ MIT：文字稿进、带配音字幕封面的竖屏成片出，作者自报 13 天 37 万播放未核实；Yari-tuber/mv-director 123★ MIT：读懂歌词卡准节拍、用代码做音乐 MV；2026-12-03 晚档衍生仓信号，本档核查收录）；共 103 条
 - 2026-12-03：晚档 X 8 条（@noahduck283 互动影游 6 块大作设计思路、@RachidSettas + @PixelArk_1 Lemo-Opuscar 纯代码 99 种电影风格、@tangxc9ke 1000 条客户评论变 Meta 广告 6 步 Claude 技能流程、@wquguru MiniMax H3 时尚平面交互卡点变装导演提示词、@Oicai777 Muse 抽 10 秒短片两个开源 Skill、@vincentzhangzx 10 个产品发布视频宝藏网站、@TraceJie AI 视频站商业账本 Article、@zhangcheng0688 hypit 参考视频拆镜头结构跑 100 变体）+ GitHub 1 个（lemomo-ai/lemo-opuscar 24,638★，许可证未识别）；去重 @spect3ral Claude 内 AI UGC 工作室引流帖、@Sadiqjhussaini0 极简四步工作流（均无方法细节）；共 100 条
 - 2026-12-03：午档 X 18 条（@swordBluesy 用 Claude 起一个不露脸 YouTube 频道、@lwssfxhj 给 Muse 配上 4 个 Skill，组建一个小型、@octopusaia 一部 AI 短片的六工具分工链路，再由一个"导演"串、@Harry_thingss 电影级一镜到底动作戏 Master Prompt：3、@Kainative 4 组能直接用的术语和提示词：别把提示词写成作文、@abs_crea8or MAGI-2 的 UGC 产品广告完整提示词：15 、@MarkBaii 啃完 8 篇 1400 万浏览的 AI 视频教程：先、@LeeAIStack AI 漫剧人物"拍一百集不换脸"：风格母版 + 定妆、@tantanyuli 七个 Grok Bot 已经跨到"交出成品"：歌词变、@leaf_sanren 自动出片 + 剪辑的王炸组合：Antigravity、@weijinqi222 用 MiniMax H3 做出一部 8 分钟短剧：5、@AIPMAndy 如何用拍电影的理论，降维打击做出优质 AI 视频、@XinWEN2001 踩穿 7 个血坑，用 AI 把@陶阿狗君封神的色卡变、@daodao166888 不露脸英文 YouTube 猎奇知识科普频道的四组提、@tangxc9ke 个人 AI 变现案例分析：成都 95 后一人用 AI、@MarkBaii 打造死忠粉的 8 个认知偏差、@aikangarooking AI 动画的外挂：15 个 Claude 制作动画开、@zhouzhou420505 15 秒 AI 视频的自动化生产线：Grok Bot）；GitHub 新增 1 个（nigo-studio/ai-film-skills 31★ MIT）
